@@ -1,0 +1,6 @@
+{
+  "name": "Mehran Farmhouse",
+  "description": "A luxury farmhouse resort website in Karachi with multi-screen navigation, interactive amenities explorer, package calculators, real-time booking inquiries, and a clean administrative dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
